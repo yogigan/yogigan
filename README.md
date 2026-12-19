@@ -8,7 +8,6 @@
 <a href="https://www.linkedin.com/in/bachtiar-nur-yogi-pratama/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Linkedin" height="30" width="40" /></a>
 </p>
 
-
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
 <a href="#"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/ProgrammingLanguages/java.svg" alt="java" height="30" width="40" /></a>
@@ -20,4 +19,6 @@
 <a href="#"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Devops/docker.svg" alt="docker" height="30" width="40" /></a>
 </p>
 
+<h3 align="left">Currently working on:</h3>
 
+- [Getmockinterview](https://www.getmockinterview.com/)
